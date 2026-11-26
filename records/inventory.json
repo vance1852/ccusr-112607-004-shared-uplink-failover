@@ -1,0 +1,64 @@
+{
+  "links": {
+    "a+": {
+      "rate": 8,
+      "domain": "cab-a"
+    },
+    "a-": {
+      "rate": 8,
+      "domain": "cab-a"
+    },
+    "b+": {
+      "rate": 8,
+      "domain": "cab-b"
+    },
+    "b-": {
+      "rate": 5,
+      "domain": "cab-b"
+    },
+    "s+": {
+      "rate": 9,
+      "domain": "exchange"
+    },
+    "s-": {
+      "rate": 8,
+      "domain": "exchange"
+    }
+  },
+  "routes": {
+    "old": {
+      "up": [
+        "a+",
+        "s+"
+      ],
+      "down": [
+        "s-",
+        "a-"
+      ]
+    },
+    "new": {
+      "up": [
+        "b+",
+        "s+"
+      ],
+      "down": [
+        "s-",
+        "b-"
+      ]
+    }
+  },
+  "flows": {
+    "handoff": {
+      "up": 3,
+      "down": 2,
+      "min_rate": 2,
+      "ordered": true
+    },
+    "video": {
+      "up": 5,
+      "down": 1,
+      "min_rate": 1,
+      "ordered": false
+    }
+  }
+}

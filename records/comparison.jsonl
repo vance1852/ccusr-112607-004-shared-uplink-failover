@@ -1,0 +1,5 @@
+{"at": 1, "kind": "link", "link": "s+", "rate": 3, "state": "shared-congestion"}
+{"at": 2, "kind": "request", "flow": "video", "operation": "trim2", "action": "degrade", "rate": 1}
+{"at": 3, "kind": "request", "flow": "handoff", "operation": "other", "route": "new"}
+{"at": 4, "kind": "delivery", "flow": "handoff", "seq": 2, "route": "old", "direction": "down", "state": "received"}
+{"at": 5, "kind": "apply", "operation": "trim2", "edge": "a+", "state": "drained"}

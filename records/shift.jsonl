@@ -1,0 +1,14 @@
+{"at": 1, "kind": "link", "link": "a+", "rate": 3, "state": "variable"}
+{"at": 2, "kind": "request", "flow": "handoff", "operation": "move1", "route": "new"}
+{"at": 3, "kind": "request", "flow": "video", "operation": "trim", "action": "degrade", "rate": 1}
+{"at": 4, "kind": "apply", "operation": "move1", "edge": "b+", "state": "forwarding"}
+{"at": 5, "kind": "link", "link": "b-", "rate": 1, "state": "congested"}
+{"at": 6, "kind": "apply", "operation": "trim", "edge": "a+", "state": "forwarding"}
+{"at": 7, "kind": "delivery", "flow": "handoff", "seq": 28, "route": "old", "direction": "down", "state": "received"}
+{"at": 8, "kind": "apply", "operation": "move1", "edge": "b-", "state": "failed"}
+{"at": 9, "kind": "link", "link": "b-", "rate": 5, "state": "healthy"}
+{"at": 10, "kind": "request", "flow": "handoff", "operation": "move2", "route": "new"}
+{"at": 11, "kind": "apply", "operation": "move2", "edge": "b-", "state": "forwarding"}
+{"at": 12, "kind": "restart", "endpoint": "routing"}
+{"at": 13, "kind": "apply", "operation": "move2", "edge": "b+", "state": "forwarding"}
+{"at": 14, "kind": "apply", "operation": "move2", "edge": "a+", "state": "drained"}
